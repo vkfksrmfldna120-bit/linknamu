@@ -10,15 +10,15 @@ export type LinkItem = {
 export type Profile = {
   name: string;
   bio: string;
-  // public/ 폴더에 넣은 사진 경로 (예: "/profile.jpg")
+  // public/ 폴더에 넣은 사진 경로 (예: "/profile.jpg") 또는 이미지 주소(https://...)
   image: string;
   links: LinkItem[];
 };
 
 export const profile: Profile = {
   name: "김소완",
-  bio: "생각하는 윤리 공부방",
-  image: "/profile-placeholder.svg",
+  bio: "윤리 교사. 다양한 생각을 나누는 수업방",
+  image: "https://placehold.co/128x128/orange/white",
   links: [
     { id: "github", title: "GitHub", url: "https://github.com/" },
     { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com/" },
